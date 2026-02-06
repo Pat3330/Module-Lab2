@@ -30,7 +30,7 @@ public class AppController {
             int a = Integer.parseInt(number1.getText());
             int b = Integer.parseInt(number2.getText());
             int sum = a + b;
-            welcomeText.setText("The sum of " + a + " and " + b + " is " + sum);
+            welcomeText.setText("The sum of " + a + " and " + b + " is " + sum + ".");
         } catch (NumberFormatException e) {
             welcomeText.setText("Please only enter numbers.");
         }
