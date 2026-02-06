@@ -32,7 +32,7 @@ public class AppController {
             int sum = a + b;
             welcomeText.setText("The sum of " + a + " and " + b + " is " + sum);
         } catch (NumberFormatException e) {
-            welcomeText.setText("Please only enter numbers");
+            welcomeText.setText("Please only enter numbers.");
         }
 
     }
